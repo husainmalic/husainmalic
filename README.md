@@ -38,7 +38,7 @@
 
 | Project | Description |
 |---|---|
-| **[Osintify](#)** | Python project that queries public APIs to collect and structure open-source information into a readable report. |
+| **[Osintify](https://github.com/husainmalic/Osintify)** | Python project that queries public APIs to collect and structure open-source information into a readable report. |
 | **[CourierPro](https://github.com/Muntaha-3/CourierManagementSystem)** | Full-stack courier & logistics management system built with ASP.NET Core MVC, EF Core, and a normalized SQL Server schema with stored procedures and triggers. |
 
 ---
