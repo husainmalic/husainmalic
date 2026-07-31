@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Husain Malik 👋</h1>
 <h3 align="center">Data Science Student · Software Developer</h3>
-
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8bcf363b-e169-4c29-88cc-753a9c74b45d" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2B579A&center=true&vCenter=true&width=600&lines=BS+Data+Science+%40+UET+Lahore;Full-stack+development+with+ASP.NET+Core+%26+Python;Automation+with+Google+Apps+Script+%2B+APIs" alt="Typing SVG" />
 </p>
